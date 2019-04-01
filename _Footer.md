@@ -7,6 +7,6 @@ BookingBoatSystem -Library PROJECT
 BookingBoatSystemTests -Test PROJECT
 -BookingTests.cs
 Data -Entityframework PROJECT
-Download and restore the databasefile: BoatBookingSystem.bak
-All projects got an App.config with a connection string.
+1. Download and restore the databasefile: BoatBookingSystem.bak
+2. All projects got an App.config with a connection string.
 3. I hope the database will work good and that you don't need to change the connectionString.
